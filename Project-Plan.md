@@ -2,6 +2,6 @@ Team Members: Ethan Nguyen, James Cheshire, Brian Chu, Bryan Ding, Javier Padill
 
 Collaboration Tools: Discord (Text/group chat)
 
-Development Tools: Python, MongoDB
+Development Tools: Python, MongoDB, React.js, Flask
 
 Sprint Velocity: Weekly
